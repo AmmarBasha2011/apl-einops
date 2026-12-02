@@ -1,0 +1,18 @@
+{
+  "name": "einops",
+  "version": "1.0.0",
+  "title": "مكتبة einops للغة APL",
+  "description": "عمليات الموترات المرنة. كلمات عربية للغة APL تلف حزمة einops.",
+  "entry": "einops_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "einops"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "einops"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-einops"
+}
